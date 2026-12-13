@@ -1,0 +1,20 @@
+# Vendor model weights — not ours, and 5 MB of binary diff noise
+*.kmodel
+
+# Device state. faces.db holds sealed records, face.key is the device key,
+# events.log records every attempt. Committing the key would undo task 3.
+faces.db
+face.key
+events.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
